@@ -1,0 +1,1 @@
+HI guys, Raz0rBeam here! heres a menu text file that has quite a few different texts than the one that comes with it originally. I will be adding new ones to the list frequently and updating the list often. Enjoy! (to download replace this file with the one in UserData)
